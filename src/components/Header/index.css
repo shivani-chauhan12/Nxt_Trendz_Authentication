@@ -1,0 +1,34 @@
+.container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.nav-img {
+  height: 50px;
+  padding: 20px;
+}
+.navitem-con {
+  display: flex;
+  flex-direction: row;
+}
+
+.nav-list {
+  display: flex;
+  flex-direction: row;
+  list-style-type: none;
+  justify-content: space-between;
+}
+
+.nav-item {
+  margin: 20px;
+}
+.nav-button {
+  background-color: #0b69ff;
+  height: 30px;
+  width: 80px;
+  color: #ffffff;
+  border: 0px;
+  border-radius: 10px; 
+  margin:10px;
+}
